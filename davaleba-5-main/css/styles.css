@@ -1,0 +1,97 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: bisque;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav li {
+  font-size: 18px;
+  list-style-type: none;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.burger span {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .burger {
+    display: flex;
+  }
+  nav {
+    position: fixed;
+    background-color: rgb(247, 138, 138);
+    left: 0;
+    top: 59px;
+    width: 100vw;
+    height: calc(100vh - 59px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: 0.3s;
+    transform: translateX(100%);
+  }
+  nav.open {
+    transform: translateX(0);
+  }
+}
+
+.burger.open span:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+.burger.open span:nth-child(2) {
+  opacity: 0;
+}
+.burger.open span:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+.shokoladi {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f8f1e7;
+}
+
+.shokoladi h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #4b2e2e;
+}
+
+.moshokolado {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.shoko-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.shoko-card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 8px;
+  border: 2px solid #6b3f2b;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
